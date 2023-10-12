@@ -6,3 +6,4 @@ Features:
 - Modern C++20 compliant
 - Modular
 - GPU matrix assembly
+- Unit tests
