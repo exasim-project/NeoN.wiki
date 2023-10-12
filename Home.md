@@ -7,3 +7,42 @@ Features:
 - Modular
 - GPU matrix assembly
 - Unit tests
+
+```
+libfiniteVolume.so => /home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/lib/libfiniteVolume.so
+        libfileFormats.so => /home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/lib/libfileFormats.so
+        libsurfMesh.so => /home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/lib/libsurfMesh.so
+    libmeshTools.so => /home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/lib/libmeshTools.so
+    libOpenFOAM.so => /home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/lib/libOpenFOAM.so
+        libz.so.1 => /lib64/libz.so.1
+    libdl.so.2 => /lib64/libdl.so.2
+        ld-linux-x86-64.so.2 => /lib64/ld-linux-x86-64.so.2
+    libstdc++.so.6 => /lib64/libstdc++.so.6
+    libm.so.6 => /lib64/libm.so.6
+    libgcc_s.so.1 => /lib64/libgcc_s.so.1
+    libpthread.so.0 => /lib64/libpthread.so.0
+    libc.so.6 => /lib64/libc.so.6
+    libPstream.so => /home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/lib/mvapich2-2.3/libPstream.so
+        libmpi.so.12 => /opt/mvapich2/gdr/2.3.7/no-mcast/no-openacc/rocm5.1/mofed5.0/mpirun/gnu10.3.1//lib64/libmpi.so.12
+            libamdhip64.so.5 => /opt/rocm-5.2.0/hip/lib/libamdhip64.so.5
+                libamd_comgr.so.2 => /opt/rocm-5.2.0/lib/libamd_comgr.so.2
+                    libtinfo.so.6 => /lib64/libtinfo.so.6
+                libhsa-runtime64.so.1 => /opt/rocm-5.2.0/lib/libhsa-runtime64.so.1
+                    libelf.so.1 => /lib64/libelf.so.1
+                    libdrm.so.2 => /lib64/libdrm.so.2
+                    libdrm_amdgpu.so.1 => /lib64/libdrm_amdgpu.so.1
+            libnuma.so.1 => /lib64/libnuma.so.1
+            libudev.so.1 => /lib64/libudev.so.1
+                libmount.so.1 => /lib64/libmount.so.1
+                    libblkid.so.1 => /lib64/libblkid.so.1
+                    libuuid.so.1 => /lib64/libuuid.so.1
+                    libselinux.so.1 => /lib64/libselinux.so.1
+                        libpcre2-8.so.0 => /lib64/libpcre2-8.so.0
+            libpciaccess.so.0 => /lib64/libpciaccess.so.0
+            libxml2.so.2 => /lib64/libxml2.so.2
+                liblzma.so.5 => /lib64/liblzma.so.5
+            librt.so.1 => /lib64/librt.so.1
+            libgfortran.so.5 => /lib64/libgfortran.so.5
+            libquadmath.so.0 => /lib64/libquadmath.so.0
+```
+    
