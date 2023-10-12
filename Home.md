@@ -10,7 +10,7 @@ Features:
 
 icoFoam shared libraries dependency
 ```
-libfiniteVolume.so => /home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/lib/libfiniteVolume.so
+    libfiniteVolume.so => /home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/lib/libfiniteVolume.so
         libfileFormats.so => /home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/lib/libfileFormats.so
         libsurfMesh.so => /home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/lib/libsurfMesh.so
     libmeshTools.so => /home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/lib/libmeshTools.so
