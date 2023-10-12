@@ -50,5 +50,7 @@ icoFoam shared libraries dependency
 ```
 nm -C -D  --defined-only libOpenFOAM.so | wc -l
 26373
+nm -C -D  --defined-only libfiniteVolume.so| wc -l
+51481
 ```
 
