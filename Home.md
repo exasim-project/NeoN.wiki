@@ -47,3 +47,8 @@ icoFoam shared libraries dependency
             libquadmath.so.0 => /lib64/libquadmath.so.0
 ```
     
+```
+nm -C -D  --defined-only libOpenFOAM.so | wc -l
+26373
+```
+
