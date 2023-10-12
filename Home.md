@@ -8,6 +8,7 @@ Features:
 - GPU matrix assembly
 - Unit tests
 
+icoFoam shared libraries dependency
 ```
 libfiniteVolume.so => /home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/lib/libfiniteVolume.so
         libfileFormats.so => /home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/lib/libfileFormats.so
