@@ -46,7 +46,8 @@ icoFoam shared libraries dependency
             libgfortran.so.5 => /lib64/libgfortran.so.5
             libquadmath.so.0 => /lib64/libquadmath.so.0
 ```
-    
+
+Even in core libraries there is a lot more stuff we don't want to touch.    
 ```
 nm -C -D  --defined-only libOpenFOAM.so | wc -l
 26373
