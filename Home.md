@@ -79,3 +79,11 @@ includes of icoFoam.C
  - initContinuityErrs.H
  - courantNo.H
  - createPhi.H
+
+classes in icoFoam.C
+ - fvVectorMatrix
+ - volScalarField
+ - volVectorField
+ - surfaceScalarField
+ - IODictionary
+ - dimensionedScalar
