@@ -69,8 +69,8 @@ content of `Make/options`
 
 includes of icoFoam.C
  - [fvCFD.H](https://www.openfoam.com/documentation/guides/latest/api/fvCFD_8H_source.html)
- - pisoControl.H
- - postProcess.H
+ - [pisoControl.H](https://www.openfoam.com/documentation/guides/latest/api/pisoControl_8H_source.html)
+ - [postProcess.H](https://www.openfoam.com/documentation/guides/latest/api/postProcess_8H_source.html)
  - addCheckCaseOptions.H
  - setRootCaseOptions.H
  - createTime.H
