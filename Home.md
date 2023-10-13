@@ -55,3 +55,13 @@ nm -C -D  --defined-only libfiniteVolume.so| wc -l
 51481
 ```
 
+```
+  EXE_INC = \
+      -I$(LIB_SRC)/finiteVolume/lnInclude \
+      -I$(LIB_SRC)/meshTools/lnInclude
+  
+  EXE_LIBS = \
+      -lfiniteVolume \
+      -lmeshTools
+```
+
