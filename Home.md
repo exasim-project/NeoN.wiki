@@ -10,6 +10,7 @@ Features:
 
 icoFoam shared libraries dependency
 ```
+lddtree
     libfiniteVolume.so => /home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/lib/libfiniteVolume.so
         libfileFormats.so => /home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/lib/libfileFormats.so
         libsurfMesh.so => /home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/lib/libsurfMesh.so
@@ -55,6 +56,7 @@ nm -C -D  --defined-only libfiniteVolume.so| wc -l
 51481
 ```
 
+content of `Make/options`
 ```
   EXE_INC = \
       -I$(LIB_SRC)/finiteVolume/lnInclude \
