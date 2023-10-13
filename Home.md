@@ -67,3 +67,15 @@ content of `Make/options`
       -lmeshTools
 ```
 
+includes of icoFoam.C
+ - fvCFD.H
+ - pisoControl.H
+ - postProcess.H
+ - addCheckCaseOptions.H
+ - setRootCaseOptions.H
+ - createTime.H
+ - createMesh.H
+ - createFields.H
+ - initContinuityErrs.H
+ - courantNo.H
+ - createPhi.H
