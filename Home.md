@@ -87,3 +87,12 @@ classes in icoFoam.C
  - surfaceScalarField
  - IODictionary
  - dimensionedScalar
+
+
+```mermaid
+  graph TD;
+      A-->B;
+      A-->C;
+      B-->D;
+      C-->D;
+```
