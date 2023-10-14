@@ -62,6 +62,7 @@ nm -C -D  --defined-only libfiniteVolume.so| wc -l
 ```
 
 ***
+## Compiler Flags for compiling icoFoam.C
 
 content of `Make/options`
 ```
