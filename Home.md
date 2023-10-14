@@ -73,7 +73,8 @@ includes of icoFoam.C
  - [postProcess.H](https://www.openfoam.com/documentation/guides/latest/api/postProcess_8H_source.html)
  - addCheckCaseOptions.H
  - setRootCaseOptions.H
- - createTime.H
+state creating includes
+ - [createTime.H](https://www.openfoam.com/documentation/guides/latest/api/createTime_8H_source.html) 
  - createMesh.H
  - createFields.H
  - initContinuityErrs.H
@@ -81,6 +82,7 @@ includes of icoFoam.C
  - createPhi.H
 
 classes in icoFoam.C
+ - FoamTime (create in createTime.H)
  - fvVectorMatrix
  - volScalarField
  - volVectorField
