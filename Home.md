@@ -8,6 +8,9 @@ Features:
 - GPU matrix assembly
 - Unit tests
 
+
+***
+
 icoFoam shared libraries dependency
 ```
 lddtree
@@ -48,6 +51,8 @@ lddtree
             libquadmath.so.0 => /lib64/libquadmath.so.0
 ```
 
+***
+
 Even in core libraries there is a lot more stuff we don't want to touch.    
 ```
 nm -C -D  --defined-only libOpenFOAM.so | wc -l
@@ -55,6 +60,8 @@ nm -C -D  --defined-only libOpenFOAM.so | wc -l
 nm -C -D  --defined-only libfiniteVolume.so| wc -l
 51481
 ```
+
+***
 
 content of `Make/options`
 ```
@@ -67,19 +74,26 @@ content of `Make/options`
       -lmeshTools
 ```
 
-includes of icoFoam.C
+***
+
+## Includes of icoFoam.C
+
+### Includes for class definitions 
  - [fvCFD.H](https://www.openfoam.com/documentation/guides/latest/api/fvCFD_8H_source.html)
  - [pisoControl.H](https://www.openfoam.com/documentation/guides/latest/api/pisoControl_8H_source.html)
  - [postProcess.H](https://www.openfoam.com/documentation/guides/latest/api/postProcess_8H_source.html)
  - addCheckCaseOptions.H
  - setRootCaseOptions.H
-state creating includes
- - [createTime.H](https://www.openfoam.com/documentation/guides/latest/api/createTime_8H_source.html) 
- - [createMesh.H](https://www.openfoam.com/documentation/guides/latest/api/createMesh_8H_source.html)
+
+### State creating includes
+ - [createTime.H](https://www.openfoam.com/documentation/guides/latest/api/createTime_8H_source.html) -> [Foam::Time](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1Time.html)
+ - [createMesh.H](https://www.openfoam.com/documentation/guides/latest/api/createMesh_8H_source.html) -> [Foam::fvMesh](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1fvMesh.html)
  - createFields.H
  - initContinuityErrs.H
  - courantNo.H
  - createPhi.H
+
+***
 
 classes in icoFoam.C
  - [Foam::Time](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1Time.html) (created in createTime.H)
@@ -91,6 +105,8 @@ classes in icoFoam.C
  - IODictionary
  - dimensionedScalar
 
+
+***
 
 ```mermaid
   graph TD;
