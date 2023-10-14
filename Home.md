@@ -101,8 +101,8 @@ classes in icoFoam.C
  - [Foam::Time](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1Time.html) (created in createTime.H)
  - [Foam::fvMesh](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1fvMesh.html) (created in createMesh.H)
  - fvVectorMatrix
- - volScalarField
- - volVectorField
+ - [volScalarField](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1GeometricField.html) GeometricField with Scalar
+ - [volVectorField](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1GeometricField.html) GeometricField with Vector
  - surfaceScalarField
  - IODictionary
  - dimensionedScalar
