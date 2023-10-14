@@ -90,7 +90,7 @@ These includes present a standardized way to create commonly required state of a
 
  - [createTime.H](https://www.openfoam.com/documentation/guides/latest/api/createTime_8H_source.html) -> [Foam::Time](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1Time.html)
  - [createMesh.H](https://www.openfoam.com/documentation/guides/latest/api/createMesh_8H_source.html) -> [Foam::fvMesh](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1fvMesh.html)
- - createFields.H
+ - createFields.H -> case dependent, volVectorField, volScalarField, dimensionedScalar, IODictionary
  - initContinuityErrs.H
  - courantNo.H
  - createPhi.H
