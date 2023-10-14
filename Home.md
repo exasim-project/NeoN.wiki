@@ -94,7 +94,7 @@ These includes present a standardized way to create commonly required state of a
  - createFields.H -> case dependent, volVectorField, volScalarField, dimensionedScalar, IODictionary
  - initContinuityErrs.H
  - courantNo.H
- - createPhi.H
+ - [createPhi.H](https://www.openfoam.com/documentation/guides/latest/api/applications_2solvers_2incompressible_2shallowWaterFoam_2createPhi_8H.html#details) (is that correct??) -> [surfaceScalarField](https://www.openfoam.com/documentation/guides/latest/api/namespaceFoam.html#a625a5be4b29d27fa4e5d9e36ba649307)
 
 ***
 
