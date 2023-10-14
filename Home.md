@@ -86,6 +86,8 @@ content of `Make/options`
  - setRootCaseOptions.H
 
 ### State creating includes
+These includes present a standardized way to create commonly required state of a simulation, ie for the creation of time an mesh instances
+
  - [createTime.H](https://www.openfoam.com/documentation/guides/latest/api/createTime_8H_source.html) -> [Foam::Time](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1Time.html)
  - [createMesh.H](https://www.openfoam.com/documentation/guides/latest/api/createMesh_8H_source.html) -> [Foam::fvMesh](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1fvMesh.html)
  - createFields.H
