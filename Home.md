@@ -82,7 +82,7 @@ state creating includes
  - createPhi.H
 
 classes in icoFoam.C
- - FoamTime (created in createTime.H)
+ - [Foam::Time](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1Time.html) (created in createTime.H)
  - [Foam::fvMesh](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1fvMesh.html) (created in createMesh.H)
  - fvVectorMatrix
  - volScalarField
