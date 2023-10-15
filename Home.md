@@ -109,7 +109,7 @@ These includes present a standardized way to create commonly required state of a
  - dimensionedScalar
 
 # Details of GeometricField
-[GeometricField](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1GeometricField.html) is a [DimensionedField] (https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1DimensionedField.html)
+[GeometricField](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1GeometricField.html) is a [DimensionedField](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1DimensionedField.html)
 ***
 
 ```mermaid
