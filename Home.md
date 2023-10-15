@@ -102,9 +102,9 @@ These includes present a standardized way to create commonly required state of a
  - [Foam::Time](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1Time.html) (created in createTime.H)
  - [Foam::fvMesh](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1fvMesh.html) (created in createMesh.H)
  - [fvVectorMatrix](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1fvMatrix.html)
- - [volScalarField](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1GeometricField.html) GeometricField with Scalar
- - [volVectorField](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1GeometricField.html) GeometricField with Vector
- - [surfaceScalarField](https://www.openfoam.com/documentation/guides/latest/api/namespaceFoam.html#a625a5be4b29d27fa4e5d9e36ba649307)
+ - [volScalarField](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1GeometricField.html) -> typedef GeometricField<scalar, fvPatchField, volMesh> volScalarField;
+ - [volVectorField](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1GeometricField.html) -> typedef GeometricField<scalar, fvPatchField, volMesh> volScalarField;
+ - [surfaceScalarField](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1GeometricField.html) -> `typedef GeometricField<scalar, fvsPatchField, surfaceMesh> surfaceScalarField `
  - IODictionary
  - dimensionedScalar
 
