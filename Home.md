@@ -1,6 +1,6 @@
 Welcome to the NeoFOAM wiki!
 
-NeoFOAM is a drop in replacement of OpenFOAMs core libraries `libfiniteVolume.so` . 
+NeoFOAM is a drop in replacement for OpenFOAMs core library `libfiniteVolume.so` . 
 
 Features:
 - Modern C++20 compliant
