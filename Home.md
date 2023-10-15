@@ -14,6 +14,15 @@ Features:
 ***
 
 icoFoam shared libraries dependency
+
+```
+Making dependencies: icoFoam.C
+g++ -std=c++11 -m64 -pthread -DOPENFOAM=2306 -DWM_DP -DWM_LABEL_SIZE=32 -Wall -Wextra -Wold-style-cast -Wnon-virtual-dtor -Wno-unused-parameter -Wno-invalid-offsetof -Wno-attributes -Wno-unknown-pragmas -O3  -DNoRepository -ftemplate-depth-100  -I/home/greole/OpenFOAM/openfoam/src/finiteVolume/lnInclude -I/home/greole/OpenFOAM/openfoam/src/meshTools/lnInclude -iquote. -IlnInclude -I/home/greole/OpenFOAM/openfoam/src/OpenFOAM/lnInclude -I/home/greole/OpenFOAM/openfoam/src/OSspecific/POSIX/lnInclude   -fPIC -c icoFoam.C -o /home/greole/OpenFOAM/openfoam/build/linux64GccDPInt32Opt/applications/solvers/incompressible/icoFoam/icoFoam.o
+g++ -std=c++11 -m64 -pthread -DOPENFOAM=2306 -DWM_DP -DWM_LABEL_SIZE=32 -Wall -Wextra -Wold-style-cast -Wnon-virtual-dtor -Wno-unused-parameter -Wno-invalid-offsetof -Wno-attributes -Wno-unknown-pragmas -O3  -DNoRepository -ftemplate-depth-100  -I/home/greole/OpenFOAM/openfoam/src/finiteVolume/lnInclude -I/home/greole/OpenFOAM/openfoam/src/meshTools/lnInclude -iquote. -IlnInclude -I/home/greole/OpenFOAM/openfoam/src/OpenFOAM/lnInclude -I/home/greole/OpenFOAM/openfoam/src/OSspecific/POSIX/lnInclude   -fPIC -Xlinker --add-needed -Xlinker --no-as-needed  /home/greole/OpenFOAM/openfoam/build/linux64GccDPInt32Opt/applications/solvers/incompressible/icoFoam/icoFoam.o -L/home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/lib \
+    -lfiniteVolume -lmeshTools -lOpenFOAM -ldl  \
+     -lm -o /home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/bin/icoFoam
+```
+
 ```
 lddtree
     libfiniteVolume.so => /home/greole/OpenFOAM/openfoam/platforms/linux64GccDPInt32Opt/lib/libfiniteVolume.so
