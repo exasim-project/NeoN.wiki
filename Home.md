@@ -110,6 +110,9 @@ These includes present a standardized way to create commonly required state of a
 
 # Details of GeometricField
 [GeometricField](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1GeometricField.html) is a [DimensionedField](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1DimensionedField.html)
+
+Usually constructed from IOobject and a [Foam::fvMesh](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1fvMesh.html)
+
 ***
 
 ```mermaid
