@@ -4,7 +4,9 @@ NeoFOAM is a drop in replacement of OpenFOAMs core libraries.
 
 Features:
 - Modern C++20 compliant
-- Modular
+- Modular:
+  - Add legacy code as plugins
+  - Allow external plugins
 - GPU matrix assembly
 - Unit tests
 
