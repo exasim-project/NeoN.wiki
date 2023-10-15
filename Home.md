@@ -108,7 +108,7 @@ These includes present a standardized way to create commonly required state of a
  - IODictionary
  - dimensionedScalar
 
-*** Details of GeometricField
+## Details of GeometricField
 
 ***
 
