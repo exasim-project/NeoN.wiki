@@ -62,7 +62,7 @@ nm -C -D  --defined-only libfiniteVolume.so| wc -l
 ```
 
 ***
-## Compiler Flags for compiling icoFoam.C
+# Compiler Flags for compiling icoFoam.C
 
 content of `Make/options`
 ```
@@ -77,16 +77,16 @@ content of `Make/options`
 
 ***
 
-## Includes of icoFoam.C
+# Includes of icoFoam.C
 
-### Includes for class definitions 
+## Includes for class definitions 
  - [fvCFD.H](https://www.openfoam.com/documentation/guides/latest/api/fvCFD_8H_source.html) under src/finiteVolume/cfdTools/general/include/
  - [pisoControl.H](https://www.openfoam.com/documentation/guides/latest/api/pisoControl_8H_source.html)
  - [postProcess.H](https://www.openfoam.com/documentation/guides/latest/api/postProcess_8H_source.html)
  - addCheckCaseOptions.H
  - setRootCaseOptions.H
 
-### State creating includes
+## State creating includes
 These includes present a standardized way to create commonly required state of a simulation, ie for the creation of time an mesh instances
 
  - [createTime.H](https://www.openfoam.com/documentation/guides/latest/api/createTime_8H_source.html) -> [Foam::Time](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1Time.html)
@@ -97,7 +97,7 @@ These includes present a standardized way to create commonly required state of a
  - [createPhi.H](https://www.openfoam.com/documentation/guides/latest/api/applications_2solvers_2incompressible_2shallowWaterFoam_2createPhi_8H.html#details) (is that correct??) -> [surfaceScalarField](https://www.openfoam.com/documentation/guides/latest/api/namespaceFoam.html#a625a5be4b29d27fa4e5d9e36ba649307)
 
 ***
-## Use of classes in icoFoam.C
+# Use of classes in icoFoam.C
 
  - [Foam::Time](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1Time.html) (created in createTime.H)
  - [Foam::fvMesh](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1fvMesh.html) (created in createMesh.H)
@@ -108,7 +108,7 @@ These includes present a standardized way to create commonly required state of a
  - IODictionary
  - dimensionedScalar
 
-## Details of GeometricField
+# Details of GeometricField
 
 ***
 
