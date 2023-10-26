@@ -128,6 +128,22 @@ defined in finiteVolume/fvMesh/fvMesh.C
 
 Usually constructed from IOobject and a [Foam::fvMesh](https://www.openfoam.com/documentation/guides/latest/api/classFoam_1_1fvMesh.html)
 
+# PDE example
+
+```
+fvVectorMatrix UEqn
+(
+   fvm::ddt(U)
+   + fvm::div(phi, U)
+   - fvm::laplacian(nu, U)
+   ==
+   force
+);
+
+solve(UEqn == -fvc::grad(p));
+```
+
+
 ***
 
 ```mermaid
