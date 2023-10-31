@@ -1,3 +1,5 @@
+This page collects notes on how a specific solver, in this case icoFOAM works. 
+
 icoFoam shared libraries dependency
 
 ```
