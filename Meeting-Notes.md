@@ -2,6 +2,9 @@
 
 ## Meeting (23.10.23)
 
+Attendance:
+* Henning Scheufler
+* Gregor Olenik
 ### Project Goals (agreed)
 
 * rewrite OpenFOAM cores to enable:
@@ -55,5 +58,5 @@
 
 ### Actions: 
 * define the license
-* decide on library name
+* decide on library name (NeoFOAM; FoamCore, .....)
 * come up with an initial architecture to that fulfills the intermediate goal and enable the project goal
