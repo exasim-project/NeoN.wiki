@@ -1,6 +1,6 @@
 ## To reach the intermediate goal (functioning DSL with a new backend with GPU extensibility):
 
-### following data is required (please add missing): 
+### following data is required to generate the DSL(please add missing): 
 * sparse matrix (fvMesh derives from lduMesh)
 * time step size (polyMesh derives from objectRegistry that stores the time)
 * field data  (geometricField)
